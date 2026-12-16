@@ -1,0 +1,11 @@
+# Vendor properties for itel S681LN
+ro.product.vendor.brand=Itel
+ro.product.vendor.device=itel-S681LN
+ro.product.vendor.manufacturer=ITEL
+ro.product.vendor.model=itel S681LN
+ro.product.vendor.name=S681LN-GL
+ro.board.platform=ums9230
+ro.soc.model=T616
+ro.soc.manufacturer=Spreadtrum
+ro.vendor.build.security_patch=2023-08-05
+ro.hardware=ums9230
