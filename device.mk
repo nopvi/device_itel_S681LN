@@ -1,4 +1,4 @@
-LOCAL_PATH := device/itel/itel-S681LN
+LOCAL_PATH := device/itel/S681LN
 
 # A/B
 AB_OTA_UPDATER := true
@@ -48,4 +48,4 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Inherit vendor
-$(call inherit-product, vendor/itel/itel-S681LN/itel-S681LN-vendor.mk)
+$(call inherit-product, vendor/itel/S681LN/S681LN-vendor.mk)

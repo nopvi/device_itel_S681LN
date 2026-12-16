@@ -1,4 +1,4 @@
-DEVICE_PATH := device/itel/itel-S681LN
+DEVICE_PATH := device/itel/S681LN
 
 # Architecture
 TARGET_ARCH := arm64
@@ -92,4 +92,4 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 BOARD_VNDK_VERSION := current
 
 # Inherit vendor
-include vendor/itel/itel-S681LN/BoardConfigVendor.mk
+include vendor/itel/S681LN/BoardConfigVendor.mk
