@@ -1,5 +1,10 @@
 LOCAL_PATH := device/itel/S681LN
 
+# First-stage and vendor fstab copies.
+PRODUCT_COPY_FILES += \
+    vendor/itel/S681LN/etc/fstab.S681LN:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.S681LN \
+    vendor/itel/S681LN/etc/fstab.S681LN:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.S681LN
+
 # A/B
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
